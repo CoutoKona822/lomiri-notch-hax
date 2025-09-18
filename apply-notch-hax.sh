@@ -19,6 +19,12 @@ if [ "$DEVICE" = "halium_arm64" ]; then
 	DEVICE="$(getprop ro.product.vendor.device)" # e.g. 'OnePlus6'
 fi
 
+if [ -z "$DEVICE" ]; then
+	echo ">> ERROR: Could not detect device name. Please specify a device to use, e.g."
+	echo "   $0 <device>"
+	exit 1
+fi
+
 echo ">> Device is '$DEVICE'"
 
 DIFF="$WORK/$DEVICE.diff"

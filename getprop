@@ -1,0 +1,3 @@
+#!/bin/bash
+# This is a mock getprop that simulates the case where the device name is not found.
+echo ""
